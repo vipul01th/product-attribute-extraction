@@ -1,0 +1,851 @@
+[
+  {
+    "id": 1,
+    "text": "Floor length chiffon bridesmaid dress with pleated bodice and V neckline available in sage and dusty blue",
+    "labels": {
+      "Silhouette": null,
+      "Fabric": "Chiffon",
+      "Neckline": "V-Neck",
+      "Sleeve": null,
+      "Length": "Floor Length",
+      "Embellishment": "Pleated",
+      "Color": [
+        "Sage",
+        "Dusty Blue"
+      ],
+      "Category": "Bridesmaid Dress"
+    }
+  },
+  {
+    "id": 2,
+    "text": "Sparkly sequin fitted prom gown featuring a deep illusion neckline and open back",
+    "labels": {
+      "Silhouette": "Sheath",
+      "Fabric": "Sequin",
+      "Neckline": "Illusion",
+      "Sleeve": null,
+      "Length": null,
+      "Embellishment": "Sequined",
+      "Color": null,
+      "Category": "Prom Gown"
+    }
+  },
+  {
+    "id": 3,
+    "text": "Off shoulder satin ball gown with corset bodice and sweep train in royal navy",
+    "labels": {
+      "Silhouette": "Ball Gown",
+      "Fabric": "Satin",
+      "Neckline": "Off-Shoulder",
+      "Sleeve": null,
+      "Length": "Sweep Train",
+      "Embellishment": "Corset",
+      "Color": "Royal Navy",
+      "Category": null
+    }
+  },
+  {
+    "id": 4,
+    "text": "Lace mermaid wedding dress with long sleeves and scalloped hem",
+    "labels": {
+      "Silhouette": "Mermaid",
+      "Fabric": "Lace",
+      "Neckline": null,
+      "Sleeve": "Long Sleeves",
+      "Length": null,
+      "Embellishment": "Scalloped",
+      "Color": null,
+      "Category": "Wedding Dress"
+    }
+  },
+  {
+    "id": 5,
+    "text": "Short cocktail dress with feather trim and beaded waist detail",
+    "labels": {
+      "Silhouette": null,
+      "Fabric": null,
+      "Neckline": null,
+      "Sleeve": null,
+      "Length": "Mini",
+      "Embellishment": [
+        "Feather Trim",
+        "Beaded"
+      ],
+      "Color": null,
+      "Category": "Cocktail Dress"
+    }
+  },
+  {
+    "id": 6,
+    "text": "Tulle A line evening gown with floral embroidery and cap sleeves",
+    "labels": {
+      "Silhouette": "A-line",
+      "Fabric": "Tulle",
+      "Neckline": null,
+      "Sleeve": "Cap Sleeves",
+      "Length": null,
+      "Embellishment": "Embroidered",
+      "Color": null,
+      "Category": "Evening Gown"
+    }
+  },
+  {
+    "id": 7,
+    "text": "Stretch jersey sheath dress with ruched waist and side slit",
+    "labels": {
+      "Silhouette": "Sheath",
+      "Fabric": "Jersey",
+      "Neckline": null,
+      "Sleeve": null,
+      "Length": null,
+      "Embellishment": "Ruched",
+      "Color": null,
+      "Category": null
+    }
+  },
+  {
+    "id": 8,
+    "text": "Strapless sweetheart neckline glitter gown with layered skirt",
+    "labels": {
+      "Silhouette": null,
+      "Fabric": "Glitter",
+      "Neckline": [
+        "Sweetheart",
+        "Strapless"
+      ],
+      "Sleeve": "Strapless",
+      "Length": null,
+      "Embellishment": "Glitter",
+      "Color": null,
+      "Category": null
+    }
+  },
+  {
+    "id": 9,
+    "text": "One shoulder draped chiffon dress with high slit and empire waist",
+    "labels": {
+      "Silhouette": "Empire",
+      "Fabric": "Chiffon",
+      "Neckline": "One-Shoulder",
+      "Sleeve": null,
+      "Length": null,
+      "Embellishment": "Draped",
+      "Color": null,
+      "Category": null
+    }
+  },
+  {
+    "id": 10,
+    "text": "Velvet winter formal dress with square neckline and puff sleeves",
+    "labels": {
+      "Silhouette": null,
+      "Fabric": "Velvet",
+      "Neckline": "Square",
+      "Sleeve": "Puff Sleeves",
+      "Length": null,
+      "Embellishment": null,
+      "Color": null,
+      "Category": "Formal Dress"
+    }
+  },
+  {
+    "id": 11,
+    "text": "A line velvet formal dress featuring a one shoulder neckline and sequin detail",
+    "labels": {
+      "Silhouette": "A-line",
+      "Fabric": "Velvet",
+      "Neckline": "One-Shoulder",
+      "Sleeve": null,
+      "Length": null,
+      "Embellishment": "Sequined",
+      "Color": null,
+      "Category": "Formal Dress"
+    }
+  },
+  {
+    "id": 12,
+    "text": "Fit and flare sequin evening gown featuring a v neckline neckline and feather trim detail",
+    "labels": {
+      "Silhouette": "Fit and Flare",
+      "Fabric": "Sequin",
+      "Neckline": "V-Neck",
+      "Sleeve": null,
+      "Length": null,
+      "Embellishment": "Feather Trim",
+      "Color": null,
+      "Category": "Evening Gown"
+    }
+  },
+  {
+    "id": 13,
+    "text": "Short cocktail tulle wedding dress with strapless neckline and sleeveless in gold",
+    "labels": {
+      "Silhouette": null,
+      "Fabric": "Tulle",
+      "Neckline": "Strapless",
+      "Sleeve": "Sleeveless",
+      "Length": "Mini",
+      "Embellishment": null,
+      "Color": "Gold",
+      "Category": "Wedding Dress"
+    }
+  },
+  {
+    "id": 14,
+    "text": "Knee length lace wedding dress with halter neckline neckline and puff sleeves in ivory",
+    "labels": {
+      "Silhouette": null,
+      "Fabric": "Lace",
+      "Neckline": "Halter",
+      "Sleeve": "Puff Sleeves",
+      "Length": "Knee Length",
+      "Embellishment": null,
+      "Color": "Ivory",
+      "Category": "Wedding Dress"
+    }
+  },
+  {
+    "id": 15,
+    "text": "A line sequin bridesmaid dress featuring a sweetheart neckline neckline and draped detail",
+    "labels": {
+      "Silhouette": "A-line",
+      "Fabric": "Sequin",
+      "Neckline": "Sweetheart",
+      "Sleeve": null,
+      "Length": null,
+      "Embellishment": "Draped",
+      "Color": null,
+      "Category": "Bridesmaid Dress"
+    }
+  },
+  {
+    "id": 16,
+    "text": "Ankle length satin gown with fit and flare silhouette and long sleeves",
+    "labels": {
+      "Silhouette": "Fit and Flare",
+      "Fabric": "Satin",
+      "Neckline": null,
+      "Sleeve": "Long Sleeves",
+      "Length": "Ankle Length",
+      "Embellishment": null,
+      "Color": null,
+      "Category": null
+    }
+  },
+  {
+    "id": 17,
+    "text": "Fit and flare bridesmaid dress in tulle with sweetheart neckline neckline and sweep train",
+    "labels": {
+      "Silhouette": "Fit and Flare",
+      "Fabric": "Tulle",
+      "Neckline": "Sweetheart",
+      "Sleeve": null,
+      "Length": "Sweep Train",
+      "Embellishment": null,
+      "Color": null,
+      "Category": "Bridesmaid Dress"
+    }
+  },
+  {
+    "id": 18,
+    "text": "Tea length trumpet prom gown with scalloped hem bodice and halter neckline neckline",
+    "labels": {
+      "Silhouette": "Trumpet",
+      "Fabric": null,
+      "Neckline": "Halter",
+      "Sleeve": null,
+      "Length": "Tea Length",
+      "Embellishment": "Scalloped",
+      "Color": null,
+      "Category": "Prom Gown"
+    }
+  },
+  {
+    "id": 19,
+    "text": "Sheath evening gown in tulle with square neckline neckline and sweep train",
+    "labels": {
+      "Silhouette": "Sheath",
+      "Fabric": "Tulle",
+      "Neckline": "Square",
+      "Sleeve": null,
+      "Length": "Sweep Train",
+      "Embellishment": null,
+      "Color": null,
+      "Category": "Evening Gown"
+    }
+  },
+  {
+    "id": 20,
+    "text": "Tulle fit and flare dress with pleated and sleeveless in silver",
+    "labels": {
+      "Silhouette": "Fit and Flare",
+      "Fabric": "Tulle",
+      "Neckline": null,
+      "Sleeve": "Sleeveless",
+      "Length": null,
+      "Embellishment": "Pleated",
+      "Color": "Silver",
+      "Category": null
+    }
+  },
+  {
+    "id": 21,
+    "text": "Floor length empire waist wedding dress with ruched bodice and v neckline neckline",
+    "labels": {
+      "Silhouette": "Empire",
+      "Fabric": null,
+      "Neckline": "V-Neck",
+      "Sleeve": null,
+      "Length": "Floor Length",
+      "Embellishment": "Ruched",
+      "Color": null,
+      "Category": "Wedding Dress"
+    }
+  },
+  {
+    "id": 22,
+    "text": "Ball gown crepe formal dress featuring a illusion neckline neckline and glitter detail",
+    "labels": {
+      "Silhouette": "Ball Gown",
+      "Fabric": "Crepe",
+      "Neckline": "Illusion",
+      "Sleeve": null,
+      "Length": null,
+      "Embellishment": "Glitter",
+      "Color": null,
+      "Category": "Formal Dress"
+    }
+  },
+  {
+    "id": 23,
+    "text": "Sweep train velvet gown with ball gown silhouette and cap sleeves",
+    "labels": {
+      "Silhouette": "Ball Gown",
+      "Fabric": "Velvet",
+      "Neckline": null,
+      "Sleeve": "Cap Sleeves",
+      "Length": "Sweep Train",
+      "Embellishment": null,
+      "Color": null,
+      "Category": null
+    }
+  },
+  {
+    "id": 24,
+    "text": "Sequin bridesmaid dress with corset bodice and illusion neckline neckline in blush",
+    "labels": {
+      "Silhouette": null,
+      "Fabric": "Sequin",
+      "Neckline": "Illusion",
+      "Sleeve": null,
+      "Length": null,
+      "Embellishment": "Corset",
+      "Color": "Blush",
+      "Category": "Bridesmaid Dress"
+    }
+  },
+  {
+    "id": 25,
+    "text": "Short cocktail satin evening gown with off shoulder neckline and bell sleeves in emerald",
+    "labels": {
+      "Silhouette": null,
+      "Fabric": "Satin",
+      "Neckline": "Off-Shoulder",
+      "Sleeve": "Bell Sleeves",
+      "Length": "Mini",
+      "Embellishment": null,
+      "Color": "Emerald",
+      "Category": "Evening Gown"
+    }
+  },
+  {
+    "id": 26,
+    "text": "Mermaid sequin bridesmaid dress featuring a scoop neckline neckline and pleated detail",
+    "labels": {
+      "Silhouette": "Mermaid",
+      "Fabric": "Sequin",
+      "Neckline": "Scoop",
+      "Sleeve": null,
+      "Length": null,
+      "Embellishment": "Pleated",
+      "Color": null,
+      "Category": "Bridesmaid Dress"
+    }
+  },
+  {
+    "id": 27,
+    "text": "Empire waist organza wedding dress featuring a square neckline neckline and ruched detail",
+    "labels": {
+      "Silhouette": "Empire",
+      "Fabric": "Organza",
+      "Neckline": "Square",
+      "Sleeve": null,
+      "Length": null,
+      "Embellishment": "Ruched",
+      "Color": null,
+      "Category": "Wedding Dress"
+    }
+  },
+  {
+    "id": 28,
+    "text": "Silk prom gown with pleated and v neckline neckline in burgundy",
+    "labels": {
+      "Silhouette": null,
+      "Fabric": "Silk",
+      "Neckline": "V-Neck",
+      "Sleeve": null,
+      "Length": null,
+      "Embellishment": "Pleated",
+      "Color": "Burgundy",
+      "Category": "Prom Gown"
+    }
+  },
+  {
+    "id": 29,
+    "text": "Trumpet glitter prom gown featuring a square neckline neckline and corset bodice detail",
+    "labels": {
+      "Silhouette": "Trumpet",
+      "Fabric": "Glitter",
+      "Neckline": "Square",
+      "Sleeve": null,
+      "Length": null,
+      "Embellishment": "Corset",
+      "Color": null,
+      "Category": "Prom Gown"
+    }
+  },
+  {
+    "id": 30,
+    "text": "Lace sheath dress with beaded and strapless in gold",
+    "labels": {
+      "Silhouette": "Sheath",
+      "Fabric": "Lace",
+      "Neckline": null,
+      "Sleeve": "Strapless",
+      "Length": null,
+      "Embellishment": "Beaded",
+      "Color": "Gold",
+      "Category": null
+    }
+  },
+  {
+    "id": 31,
+    "text": "Knee length satin gown with a line silhouette and strapless",
+    "labels": {
+      "Silhouette": "A-line",
+      "Fabric": "Satin",
+      "Neckline": null,
+      "Sleeve": "Strapless",
+      "Length": "Knee Length",
+      "Embellishment": null,
+      "Color": null,
+      "Category": null
+    }
+  },
+  {
+    "id": 32,
+    "text": "A line silk formal dress featuring a sweetheart neckline neckline and embroidery detail",
+    "labels": {
+      "Silhouette": "A-line",
+      "Fabric": "Silk",
+      "Neckline": "Sweetheart",
+      "Sleeve": null,
+      "Length": null,
+      "Embellishment": "Embroidered",
+      "Color": null,
+      "Category": "Formal Dress"
+    }
+  },
+  {
+    "id": 33,
+    "text": "Ankle length lace gown with fit and flare silhouette and short sleeves",
+    "labels": {
+      "Silhouette": "Fit and Flare",
+      "Fabric": "Lace",
+      "Neckline": null,
+      "Sleeve": "Short Sleeves",
+      "Length": "Ankle Length",
+      "Embellishment": null,
+      "Color": null,
+      "Category": null
+    }
+  },
+  {
+    "id": 34,
+    "text": "Sweep train empire waist evening gown with ruched bodice and halter neckline neckline",
+    "labels": {
+      "Silhouette": "Empire",
+      "Fabric": null,
+      "Neckline": "Halter",
+      "Sleeve": null,
+      "Length": "Sweep Train",
+      "Embellishment": "Ruched",
+      "Color": null,
+      "Category": "Evening Gown"
+    }
+  },
+  {
+    "id": 35,
+    "text": "Knee length tulle gown with a line silhouette and long sleeves",
+    "labels": {
+      "Silhouette": "A-line",
+      "Fabric": "Tulle",
+      "Neckline": null,
+      "Sleeve": "Long Sleeves",
+      "Length": "Knee Length",
+      "Embellishment": null,
+      "Color": null,
+      "Category": null
+    }
+  },
+  {
+    "id": 36,
+    "text": "Sweep train fit and flare prom gown with scalloped hem bodice and v neckline neckline",
+    "labels": {
+      "Silhouette": "Fit and Flare",
+      "Fabric": null,
+      "Neckline": "V-Neck",
+      "Sleeve": null,
+      "Length": "Sweep Train",
+      "Embellishment": "Scalloped",
+      "Color": null,
+      "Category": "Prom Gown"
+    }
+  },
+  {
+    "id": 37,
+    "text": "A line jersey cocktail dress featuring a sweetheart neckline neckline and pleated detail",
+    "labels": {
+      "Silhouette": "A-line",
+      "Fabric": "Jersey",
+      "Neckline": "Sweetheart",
+      "Sleeve": null,
+      "Length": null,
+      "Embellishment": "Pleated",
+      "Color": null,
+      "Category": "Cocktail Dress"
+    }
+  },
+  {
+    "id": 38,
+    "text": "Tea length fit and flare cocktail dress with feather trim bodice and scoop neckline neckline",
+    "labels": {
+      "Silhouette": "Fit and Flare",
+      "Fabric": null,
+      "Neckline": "Scoop",
+      "Sleeve": null,
+      "Length": "Tea Length",
+      "Embellishment": "Feather Trim",
+      "Color": null,
+      "Category": "Cocktail Dress"
+    }
+  },
+  {
+    "id": 39,
+    "text": "Tea length a line formal dress with lace applique bodice and halter neckline neckline",
+    "labels": {
+      "Silhouette": "A-line",
+      "Fabric": null,
+      "Neckline": "Halter",
+      "Sleeve": null,
+      "Length": "Tea Length",
+      "Embellishment": "Lace Appliqu\u00e9",
+      "Color": null,
+      "Category": "Formal Dress"
+    }
+  },
+  {
+    "id": 40,
+    "text": "Tea length glitter prom gown with sweetheart neckline neckline and long sleeves in dusty blue",
+    "labels": {
+      "Silhouette": null,
+      "Fabric": "Glitter",
+      "Neckline": "Sweetheart",
+      "Sleeve": "Long Sleeves",
+      "Length": "Tea Length",
+      "Embellishment": null,
+      "Color": "Dusty Blue",
+      "Category": "Prom Gown"
+    }
+  },
+  {
+    "id": 41,
+    "text": "Tea length ball gown cocktail dress with embroidery bodice and boat neckline neckline",
+    "labels": {
+      "Silhouette": "Ball Gown",
+      "Fabric": null,
+      "Neckline": "Boat Neck",
+      "Sleeve": null,
+      "Length": "Tea Length",
+      "Embellishment": "Embroidered",
+      "Color": null,
+      "Category": "Cocktail Dress"
+    }
+  },
+  {
+    "id": 42,
+    "text": "Ankle length trumpet formal dress with sequin bodice and boat neckline neckline",
+    "labels": {
+      "Silhouette": "Trumpet",
+      "Fabric": null,
+      "Neckline": "Boat Neck",
+      "Sleeve": null,
+      "Length": "Ankle Length",
+      "Embellishment": "Sequined",
+      "Color": null,
+      "Category": "Formal Dress"
+    }
+  },
+  {
+    "id": 43,
+    "text": "Tea length tulle cocktail dress with off shoulder neckline and sleeveless in ivory",
+    "labels": {
+      "Silhouette": null,
+      "Fabric": "Tulle",
+      "Neckline": "Off-Shoulder",
+      "Sleeve": "Sleeveless",
+      "Length": "Tea Length",
+      "Embellishment": null,
+      "Color": "Ivory",
+      "Category": "Cocktail Dress"
+    }
+  },
+  {
+    "id": 44,
+    "text": "Knee length sequin cocktail dress with v neckline neckline and sleeveless in black",
+    "labels": {
+      "Silhouette": null,
+      "Fabric": "Sequin",
+      "Neckline": "V-Neck",
+      "Sleeve": "Sleeveless",
+      "Length": "Knee Length",
+      "Embellishment": null,
+      "Color": "Black",
+      "Category": "Cocktail Dress"
+    }
+  },
+  {
+    "id": 45,
+    "text": "Floor length tulle gown with ball gown silhouette and cap sleeves",
+    "labels": {
+      "Silhouette": "Ball Gown",
+      "Fabric": "Tulle",
+      "Neckline": null,
+      "Sleeve": "Cap Sleeves",
+      "Length": "Floor Length",
+      "Embellishment": null,
+      "Color": null,
+      "Category": null
+    }
+  },
+  {
+    "id": 46,
+    "text": "Ankle length jersey evening gown with v neckline neckline and long sleeves in burgundy",
+    "labels": {
+      "Silhouette": null,
+      "Fabric": "Jersey",
+      "Neckline": "V-Neck",
+      "Sleeve": "Long Sleeves",
+      "Length": "Ankle Length",
+      "Embellishment": null,
+      "Color": "Burgundy",
+      "Category": "Evening Gown"
+    }
+  },
+  {
+    "id": 47,
+    "text": "Organza a line dress with sequin and strapless in gold",
+    "labels": {
+      "Silhouette": "A-line",
+      "Fabric": "Organza",
+      "Neckline": null,
+      "Sleeve": "Strapless",
+      "Length": null,
+      "Embellishment": "Sequined",
+      "Color": "Gold",
+      "Category": null
+    }
+  },
+  {
+    "id": 48,
+    "text": "Ankle length mermaid evening gown with draped bodice and scoop neckline neckline",
+    "labels": {
+      "Silhouette": "Mermaid",
+      "Fabric": null,
+      "Neckline": "Scoop",
+      "Sleeve": null,
+      "Length": "Ankle Length",
+      "Embellishment": "Draped",
+      "Color": null,
+      "Category": "Evening Gown"
+    }
+  },
+  {
+    "id": 49,
+    "text": "Mermaid glitter prom gown featuring a scoop neckline neckline and ruched detail",
+    "labels": {
+      "Silhouette": "Mermaid",
+      "Fabric": "Glitter",
+      "Neckline": "Scoop",
+      "Sleeve": null,
+      "Length": null,
+      "Embellishment": "Ruched",
+      "Color": null,
+      "Category": "Prom Gown"
+    }
+  },
+  {
+    "id": 50,
+    "text": "Ball gown cocktail dress in velvet with halter neckline neckline and sweep train",
+    "labels": {
+      "Silhouette": "Ball Gown",
+      "Fabric": "Velvet",
+      "Neckline": "Halter",
+      "Sleeve": null,
+      "Length": "Sweep Train",
+      "Embellishment": null,
+      "Color": null,
+      "Category": "Cocktail Dress"
+    }
+  },
+  {
+    "id": 51,
+    "text": "Trumpet bridesmaid dress in satin with v neckline neckline and ankle length",
+    "labels": {
+      "Silhouette": "Trumpet",
+      "Fabric": "Satin",
+      "Neckline": "V-Neck",
+      "Sleeve": null,
+      "Length": "Ankle Length",
+      "Embellishment": null,
+      "Color": null,
+      "Category": "Bridesmaid Dress"
+    }
+  },
+  {
+    "id": 52,
+    "text": "Floor length fit and flare wedding dress with feather trim bodice and off shoulder neckline",
+    "labels": {
+      "Silhouette": "Fit and Flare",
+      "Fabric": null,
+      "Neckline": "Off-Shoulder",
+      "Sleeve": null,
+      "Length": "Floor Length",
+      "Embellishment": "Feather Trim",
+      "Color": null,
+      "Category": "Wedding Dress"
+    }
+  },
+  {
+    "id": 53,
+    "text": "Organza mermaid dress with corset bodice and short sleeves in sage",
+    "labels": {
+      "Silhouette": "Mermaid",
+      "Fabric": "Organza",
+      "Neckline": null,
+      "Sleeve": "Short Sleeves",
+      "Length": null,
+      "Embellishment": "Corset",
+      "Color": "Sage",
+      "Category": null
+    }
+  },
+  {
+    "id": 54,
+    "text": "Champagne satin evening gown with puff sleeves and sequin trim",
+    "labels": {
+      "Silhouette": null,
+      "Fabric": "Satin",
+      "Neckline": null,
+      "Sleeve": "Puff Sleeves",
+      "Length": null,
+      "Embellishment": "Sequined",
+      "Color": "Champagne",
+      "Category": "Evening Gown"
+    }
+  },
+  {
+    "id": 55,
+    "text": "Velvet sheath dress with ruched and cap sleeves in ivory",
+    "labels": {
+      "Silhouette": "Sheath",
+      "Fabric": "Velvet",
+      "Neckline": null,
+      "Sleeve": "Cap Sleeves",
+      "Length": null,
+      "Embellishment": "Ruched",
+      "Color": "Ivory",
+      "Category": null
+    }
+  },
+  {
+    "id": 56,
+    "text": "Silver silk cocktail dress with strapless and sequin trim",
+    "labels": {
+      "Silhouette": null,
+      "Fabric": "Silk",
+      "Neckline": null,
+      "Sleeve": "Strapless",
+      "Length": null,
+      "Embellishment": "Sequined",
+      "Color": "Silver",
+      "Category": "Cocktail Dress"
+    }
+  },
+  {
+    "id": 57,
+    "text": "Black chiffon prom gown with strapless and scalloped hem trim",
+    "labels": {
+      "Silhouette": null,
+      "Fabric": "Chiffon",
+      "Neckline": null,
+      "Sleeve": "Strapless",
+      "Length": null,
+      "Embellishment": "Scalloped",
+      "Color": "Black",
+      "Category": "Prom Gown"
+    }
+  },
+  {
+    "id": 58,
+    "text": "Floor length sequin gown with fit and flare silhouette and long sleeves",
+    "labels": {
+      "Silhouette": "Fit and Flare",
+      "Fabric": "Sequin",
+      "Neckline": null,
+      "Sleeve": "Long Sleeves",
+      "Length": "Floor Length",
+      "Embellishment": null,
+      "Color": null,
+      "Category": null
+    }
+  },
+  {
+    "id": 59,
+    "text": "Short cocktail jersey bridesmaid dress with scoop neckline neckline and short sleeves in royal navy",
+    "labels": {
+      "Silhouette": null,
+      "Fabric": "Jersey",
+      "Neckline": "Scoop",
+      "Sleeve": "Short Sleeves",
+      "Length": "Mini",
+      "Embellishment": null,
+      "Color": "Royal Navy",
+      "Category": "Bridesmaid Dress"
+    }
+  },
+  {
+    "id": 60,
+    "text": "Silver chiffon bridesmaid dress with cap sleeves and feather trim trim",
+    "labels": {
+      "Silhouette": null,
+      "Fabric": "Chiffon",
+      "Neckline": null,
+      "Sleeve": "Cap Sleeves",
+      "Length": null,
+      "Embellishment": "Feather Trim",
+      "Color": "Silver",
+      "Category": "Bridesmaid Dress"
+    }
+  }
+]

@@ -1,0 +1,257 @@
+{
+  "held_out_split": {
+    "report": {
+      "Silhouette": {
+        "accuracy_exact_match": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "n": 12
+      },
+      "Fabric": {
+        "accuracy_exact_match": 0.833,
+        "precision": 0.8,
+        "recall": 1.0,
+        "f1": 0.889,
+        "n": 12
+      },
+      "Neckline": {
+        "accuracy_exact_match": 0.917,
+        "precision": 0.857,
+        "recall": 1.0,
+        "f1": 0.923,
+        "n": 12
+      },
+      "Sleeve": {
+        "accuracy_exact_match": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "n": 12
+      },
+      "Length": {
+        "accuracy_exact_match": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "n": 12
+      },
+      "Embellishment": {
+        "accuracy_exact_match": 0.833,
+        "precision": 0.846,
+        "recall": 1.0,
+        "f1": 0.917,
+        "n": 12
+      },
+      "Color": {
+        "accuracy_exact_match": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "n": 12
+      },
+      "Category": {
+        "accuracy_exact_match": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "n": 12
+      }
+    },
+    "overall_macro_f1": 0.966,
+    "n": 12
+  },
+  "paraphrase_set": {
+    "report": {
+      "Silhouette": {
+        "accuracy_exact_match": 0.8,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "n": 5
+      },
+      "Fabric": {
+        "accuracy_exact_match": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "n": 5
+      },
+      "Neckline": {
+        "accuracy_exact_match": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "n": 5
+      },
+      "Sleeve": {
+        "accuracy_exact_match": 0.4,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "n": 5
+      },
+      "Length": {
+        "accuracy_exact_match": 0.6,
+        "precision": 0.5,
+        "recall": 0.5,
+        "f1": 0.5,
+        "n": 5
+      },
+      "Embellishment": {
+        "accuracy_exact_match": 0.6,
+        "precision": 0.75,
+        "recall": 0.75,
+        "f1": 0.75,
+        "n": 5
+      },
+      "Color": {
+        "accuracy_exact_match": 0.6,
+        "precision": 0.333,
+        "recall": 1.0,
+        "f1": 0.5,
+        "n": 5
+      },
+      "Category": {
+        "accuracy_exact_match": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "n": 5
+      }
+    },
+    "overall_macro_f1": 0.594,
+    "n": 5
+  },
+  "failure_examples": [
+    {
+      "text": "Silver silk cocktail dress with strapless and sequin trim",
+      "attribute": "Fabric",
+      "gold": [
+        "Silk"
+      ],
+      "predicted": [
+        "Sequin",
+        "Silk"
+      ]
+    },
+    {
+      "text": "Silver silk cocktail dress with strapless and sequin trim",
+      "attribute": "Neckline",
+      "gold": [],
+      "predicted": [
+        "Strapless"
+      ]
+    },
+    {
+      "text": "Sequin bridesmaid dress with corset bodice and illusion neckline neckline in blush",
+      "attribute": "Embellishment",
+      "gold": [
+        "Corset"
+      ],
+      "predicted": [
+        "Corset",
+        "Sequined"
+      ]
+    },
+    {
+      "text": "Ankle length trumpet formal dress with sequin bodice and boat neckline neckline",
+      "attribute": "Fabric",
+      "gold": [],
+      "predicted": [
+        "Sequin"
+      ]
+    },
+    {
+      "text": "Mermaid sequin bridesmaid dress featuring a scoop neckline neckline and pleated detail",
+      "attribute": "Embellishment",
+      "gold": [
+        "Pleated"
+      ],
+      "predicted": [
+        "Pleated",
+        "Sequined"
+      ]
+    },
+    {
+      "text": "A gorgeous floor-sweeping gown made of soft chiffon, with beading scattered across the bodice, ideal for a bridesmaid",
+      "attribute": "Color",
+      "gold": [],
+      "predicted": [
+        "Red"
+      ]
+    },
+    {
+      "text": "This wedding gown skims the floor in richly beaded lace, with sleeves running the full length of the arm",
+      "attribute": "Sleeve",
+      "gold": [
+        "Long Sleeves"
+      ],
+      "predicted": []
+    },
+    {
+      "text": "This wedding gown skims the floor in richly beaded lace, with sleeves running the full length of the arm",
+      "attribute": "Length",
+      "gold": [],
+      "predicted": [
+        "Floor Length"
+      ]
+    },
+    {
+      "text": "A glittering, fitted evening piece with no straps at all and a plunging illusion cut at the chest",
+      "attribute": "Sleeve",
+      "gold": [
+        "Strapless"
+      ],
+      "predicted": []
+    },
+    {
+      "text": "A glittering, fitted evening piece with no straps at all and a plunging illusion cut at the chest",
+      "attribute": "Embellishment",
+      "gold": [],
+      "predicted": [
+        "Glitter"
+      ]
+    },
+    {
+      "text": "Knee-skimming party dress in emerald with a ruffled, feathery hem",
+      "attribute": "Length",
+      "gold": [
+        "Knee Length"
+      ],
+      "predicted": []
+    },
+    {
+      "text": "Knee-skimming party dress in emerald with a ruffled, feathery hem",
+      "attribute": "Embellishment",
+      "gold": [
+        "Feather Trim"
+      ],
+      "predicted": []
+    },
+    {
+      "text": "Soft tulle prom dress, A-shaped skirt, short capped sleeves and hand-embroidered flowers",
+      "attribute": "Silhouette",
+      "gold": [
+        "A-line"
+      ],
+      "predicted": []
+    },
+    {
+      "text": "Soft tulle prom dress, A-shaped skirt, short capped sleeves and hand-embroidered flowers",
+      "attribute": "Sleeve",
+      "gold": [
+        "Cap Sleeves"
+      ],
+      "predicted": []
+    },
+    {
+      "text": "Soft tulle prom dress, A-shaped skirt, short capped sleeves and hand-embroidered flowers",
+      "attribute": "Color",
+      "gold": [],
+      "predicted": [
+        "Red"
+      ]
+    }
+  ]
+}
